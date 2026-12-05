@@ -18,6 +18,17 @@ Although backend is my primary focus, I’m comfortable working across the stack
 
 ---
 
+## Languages
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img alt="Most used languages across my public and private repositories" src="assets/languages-light.svg" width="480">
+</picture>
+
+<!-- Regenerate: node tools/languages.mjs (GitHub CLI logged in; public and private repos, forks left out). -->
+
+---
+
 ## What I usually build
 
 - Most of my work involves systems that must run continuously, handle failures gracefully, and remain predictable under load.
